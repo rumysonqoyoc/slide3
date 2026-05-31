@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #0742a2;
+  color: #fff;
+  padding: 15px 20px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.main-content-wrapper {
+  display: flex;
+  margin-top: 60px; /* Altura de la barra horizontal */
+  height: calc(100vh - 60px);
+  position: relative;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #03377a;
+  color: #aadfed;
+  position: fixed;
+  left: -250px; /* Oculto por defecto */
+  height: 100%;
+  transition: left 0.3s ease;
+  z-index: 900;
+}
+
+.sidebar.open {
+  left: 0; /* Desplegado */
+}
+
+.sidebar-nav {
+  list-style: none;
+  padding: 20px;
+}
+
+.sidebar-nav li a {
+  display: block;
+  padding: 15px 10px;
+  color: #f7f4f4;
+  text-decoration: none;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  margin-left: 0;
+  transition: margin-left 0.3s ease;
+}
+
+/* Ajuste si el sidebar empuja el contenido al desplegarse */
+.sidebar.open ~ .content {
+  margin-left: 250px; 
+}

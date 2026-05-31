@@ -1,0 +1,29 @@
+table.dataTable.display thead th, 
+table.dataTable.stripe thead th {
+    background-color: #053b72;
+    color: #ffffff;
+    font-weight: bold;
+    text-align: center;
+}
+
+table.dataTable.stripe tbody tr.odd {
+    background-color: #0ce7a5;
+}
+table.dataTable.stripe tbody tr.even {
+    background-color: #0e606b;
+}
+
+table.dataTable.hover tbody tr:hover, 
+table.dataTable.display tbody tr:hover {
+    background-color: #033e72;
+    color: #c1ede0;
+}
+
+table.dataTable {
+    border-collapse: collapse !important;
+    border: 1px solid #ddd;
+}
+table.dataTable tbody td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #ddd;
+}
